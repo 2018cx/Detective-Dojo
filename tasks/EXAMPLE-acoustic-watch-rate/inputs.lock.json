@@ -1,0 +1,8 @@
+{
+  "schema": "dd-inputs-lock-v1",
+  "task_id": "measurement-acoustic-watch-rate",
+  "hf_repo": "Detective-Dojo/community-media",
+  "hf_revision": "main",
+  "status": "example-reference",
+  "files": []
+}

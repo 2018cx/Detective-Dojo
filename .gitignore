@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.DS_Store
+.venv/
+dd-private-vault-*.zip
+# Raw clue binaries are hydrated locally via `dojo pull` and hosted unpacked on Hugging Face — never committed to Git
+tasks/*/environment/inputs/
